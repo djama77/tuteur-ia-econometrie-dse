@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { m201Course } from "@/app/data/m2-01";
+import { m201Course } from "../../data/m2-01";
 
 type RequestBody = { question?: string; moduleCode?: string; chapterIndex?: number };
 
