@@ -53,8 +53,7 @@ export const m201Course: CourseChapter[] = [
         "Données : (X,Y) = (1,3), (2,5), (3,4), (4,6), (5,7). Les moyennes sont X̄=3 et Ȳ=5.",
         "La pente MCO est la somme des produits centrés divisée par la somme des carrés centrés : le numérateur vaut 9 et le dénominateur vaut 10. Donc β̂₁=0,9. La constante vaut β̂₀=Ȳ−β̂₁X̄=5−0,9×3=2,3.",
         "L'équation estimée est Ŷ=2,3+0,9X. Pour X=4, la valeur prédite est 5,9. La valeur observée est 6 ; le résidu est donc 6−5,9=0,1."
-      ], formula: "β̂₁ = Σ(Xᵢ−X̄)(Yᵢ−Ȳ) / Σ(Xᵢ−X̄)² = 9/10 = 0,9
-β̂₀ = Ȳ − β̂₁X̄ = 2,3" },
+      ], formula: `β̂₁ = Σ(Xᵢ−X̄)(Yᵢ−Ȳ) / Σ(Xᵢ−X̄)² = 9/10 = 0,9\nβ̂₀ = Ȳ − β̂₁X̄ = 2,3` },
       { title: "6. Application économique et limites", body: [
         "Une application possible consiste à étudier la relation entre formation et revenu, ou entre dépenses d'éducation et réussite scolaire. Il faut définir la population, la période, les variables, les sources et les facteurs de confusion potentiels.",
         "Si la motivation, l'origine sociale ou l'expérience influencent à la fois la formation et le revenu, leur omission peut rendre X corrélé avec u. Le coefficient MCO ne peut alors pas être interprété automatiquement comme un effet causal.",
