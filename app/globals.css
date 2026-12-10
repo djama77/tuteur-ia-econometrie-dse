@@ -98,3 +98,21 @@ h3{font-size:15px;margin:0}
 .footer-note{font-size:10px;color:#8b97a8;margin-top:25px;line-height:1.6}
 @media(max-width:1000px){.app-shell{grid-template-columns:205px 1fr}.module-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.stats{grid-template-columns:repeat(2,1fr)}.content{padding:25px 22px}.topbar{padding:0 22px}}
 @media(max-width:700px){.app-shell{display:block}.sidebar{padding:12px;display:block;border-right:0;border-bottom:1px solid var(--line)}.brand{padding:4px 7px 12px}.sidebar nav,.sidebar-bottom{display:none}.main{width:100%}.topbar{height:55px;padding:0 16px}.content{padding:20px 14px 40px}.hero{padding:21px;display:block}.hero h1{font-size:21px}.hero-stat{border:0;border-top:1px solid #ffffff40;padding:13px 0 0;margin-top:12px}.hero-stat strong{font-size:25px}.stats{gap:8px}.stat-card{padding:12px}.stat-number{font-size:21px}.module-grid{grid-template-columns:1fr}.two-col,.course-layout{grid-template-columns:1fr}.section-head{align-items:flex-start;flex-direction:column}.search{width:100%}.course-list{grid-template-columns:repeat(2,minmax(0,1fr))}.lesson{padding:18px}h1{font-size:24px}}
+
+
+.course-content{margin-top:8px}
+.course-section{padding:18px 0;border-bottom:1px solid var(--line)}
+.course-section:last-child{border-bottom:0}
+.course-section h3{margin:0 0 11px;font-size:15px}
+.course-section p{font-size:12px;line-height:1.8;color:#53647b;margin:8px 0}
+.course-section ul{padding-left:20px}
+.course-section li{font-size:12px;line-height:1.75;color:#53647b;margin:5px 0}
+.course-section .formula{white-space:pre-line;overflow-x:auto;font-size:16px;line-height:1.8}
+.code-grid{display:grid;grid-template-columns:1fr;gap:10px;margin-top:12px}
+.code-panel{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#101b2c}
+.code-label{padding:9px 12px;background:#1a2b43;color:#d9e5f5;font-size:10px;font-weight:800;letter-spacing:.5px}
+.code-panel pre{margin:0;padding:14px;overflow-x:auto;white-space:pre;font-size:11px;line-height:1.7;color:#e5edf8}
+.self-check{border:1px solid var(--line);border-radius:9px;padding:12px;margin:8px 0;background:#fbfcfe}
+.self-check summary{cursor:pointer;font-size:12px;font-weight:700;color:var(--ink)}
+.self-check p{margin:10px 0 0;padding-top:9px;border-top:1px solid var(--line);font-size:12px;color:#53647b;line-height:1.7}
+@media(min-width:1050px){.code-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
