@@ -1,17 +1,28 @@
 # Tuteur IA Économétrie DSE
 
-Plateforme d'apprentissage en économétrie et statistique appliquée, structurée autour de deux espaces :
-- **Master 2** : apprentissage et approfondissement, niveau prioritaire ;
-- **Master 1** : révision et consolidation des prérequis.
+Plateforme d'apprentissage en économétrie et statistique appliquée, organisée autour de deux niveaux :
+- **Master 1** : consolidation des prérequis et révision ;
+- **Master 2** : approfondissement théorique et pratique.
 
-## Première version
+Le projet prend Dakar School of Economics (DSE) comme établissement de référence. Les contenus développés dans ce dépôt sont des supports pédagogiques complémentaires originaux. Ils ne sont pas présentés comme des polycopiés officiels de DSE.
 
-- Tableau de bord responsive.
-- Catalogue de 15 matières M1 et 20 modules M2 issus du cahier des charges.
-- Navigation par niveau, recherche de matières et sélection de chapitres.
-- Première trame de leçon et exemples pédagogiques explicitement signalés.
-- Diagnostic interactif de cinq questions avec correction expliquée.
-- Suivi local des chapitres terminés (stockage dans le navigateur).
+## État du contenu pédagogique
+
+- Catalogue de travail : 15 matières M1 et 20 modules M2, construits à partir du cahier des charges transmis. Cette liste reste à confronter à la maquette pédagogique officielle.
+- **M2-01 — Économétrie théorique avancée** : trois chapitres détaillés sur modélisation/identification, biais/variance/efficacité, consistance et normalité asymptotique.
+- **M2-02 — Statistique asymptotique** : trois chapitres détaillés sur les modes de convergence, LGN/TCL, méthode delta et inférence asymptotique.
+- API de tutorat contextuel indexant les chapitres M2-01 et M2-02.
+- Exemples numériques fictifs explicitement identifiés.
+- Applications Stata, R et Python dans les leçons détaillées.
+- Diagnostic interactif, navigation par niveau et suivi local des chapitres.
+
+## Recherche et traçabilité
+
+Consulter [la note de recherche documentaire et les références](docs/recherche-et-references.md).
+
+Une source institutionnelle du ministère sénégalais confirme l'existence du Master « économétrie, statistiques appliquées » à Dakar School of Economics. Les sources publiques retrouvées ne détaillent pas le découpage officiel des unités d'enseignement M1/M2. Les modules du catalogue sont donc une architecture pédagogique de travail, pas une transcription certifiée du syllabus DSE.
+
+Les ressources universitaires externes (MIT OpenCourseWare et cours graduate librement accessibles) servent à structurer les notions et les exercices. Elles sont référencées dans la note documentaire. Les contenus rédigés dans l'application sont des synthèses originales, non des reproductions de cours protégés.
 
 ## Lancer le projet
 
@@ -30,29 +41,30 @@ Pour vérifier la compilation :
 npm run build
 ```
 
-## Structure initiale
+## Structure utile
 
 ```text
 app/
+  api/tutor/route.ts
+  components/TutorChat.tsx
+  data/m2-01.ts
+  data/m2-02.ts
   globals.css
-  layout.tsx
   page.tsx
-README.md
-package.json
-tsconfig.json
-next.config.ts
+docs/
+  recherche-et-references.md
 ```
 
-## Prochaines étapes
+## Limites actuelles et prochaines étapes
 
-1. Développer chaque cours selon les 22 rubriques pédagogiques du cahier des charges.
-2. Ajouter les exercices progressifs, les corrigés détaillés et les examens blancs.
-3. Ajouter les travaux pratiques Stata, R, Python et SPSS.
-4. Intégrer les documents PDF, Word, PowerPoint, Excel, CSV et scripts.
-5. Mettre en place une base de données et une authentification pour conserver la progression entre appareils.
-6. Ajouter un moteur IA relié à une bibliothèque documentaire vérifiée (RAG), avec citations des supports.
-7. Vérifier les matières et intitulés avec la maquette et les supports officiels DSE.
+1. Les supports M1 et les autres modules M2 doivent encore être développés chapitre par chapitre.
+2. Les exercices et examens proposés sont des exercices pédagogiques originaux, pas des sujets officiels DSE.
+3. Les commandes logicielles doivent être exécutées et testées dans les environnements Stata, R et Python avant utilisation sur des données réelles.
+4. Le tutorat actuel recherche dans les cours intégrés ; il n'est pas encore connecté à un grand modèle d'IA externe.
+5. Une base de données et une authentification seront nécessaires pour synchroniser la progression entre appareils.
+6. La maquette officielle, les intitulés d'UE, les volumes horaires et les crédits doivent être vérifiés à partir des documents DSE transmis.
+7. Le cahier des charges mentionne 22 rubriques pédagogiques, mais la liste complète de ces 22 rubriques doit être récupérée et validée avant d'affirmer que chaque cours les respecte toutes.
 
 ## Rigueur scientifique
 
-Les intitulés de ce dépôt reprennent le référentiel du cahier des charges fourni. Ils ne sont pas présentés comme une maquette officielle certifiée de DSE. Aucun résultat empirique réel n'est inventé ; les exemples fictifs doivent être identifiés comme tels.
+Aucun résultat empirique, coefficient, effectif ou résultat d'examen DSE n'est inventé. Les exemples fictifs sont identifiés comme tels. Les limites des hypothèses et des méthodes sont expliquées dans les leçons.
