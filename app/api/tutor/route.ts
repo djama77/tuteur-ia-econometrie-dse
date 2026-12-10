@@ -1,5 +1,6 @@
 import { NextResponse } from "next/server";
 import { m201Course } from "../../data/m2-01";
+import { m202Course } from "../../data/m2-02";
 
 type RequestBody = { question?: string; moduleCode?: string; chapterIndex?: number };
 
@@ -26,8 +27,9 @@ export async function POST(request: Request) {
   const chapterIndex = Number.isInteger(body.chapterIndex) ? Math.min(2, Math.max(0, body.chapterIndex as number)) : 0;
   const words = tokens(question);
 
-  if (moduleCode === "M2-01") {
-    const chapter = m201Course[chapterIndex];
+  if (moduleCode === "M2-01" || moduleCode === "M2-02") {
+    const course = moduleCode === "M2-02" ? m202Course : m201Course;
+    const chapter = course[chapterIndex];
     const candidates = chapter.sections.map(section => {
       const corpus = tokens(section.title + " " + section.body.join(" ") + " " + (section.formula ?? "") + " " + (section.bullets ?? []).join(" "));
       const score = words.reduce((sum, word) => sum + (corpus.includes(word) ? 1 : 0), 0);
