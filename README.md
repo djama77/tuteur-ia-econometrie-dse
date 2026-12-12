@@ -15,6 +15,7 @@ Le projet prend Dakar School of Economics (DSE) comme établissement de référe
 - Exemples numériques fictifs explicitement identifiés.
 - Applications Stata, R et Python dans les leçons détaillées.
 - Diagnostic interactif, navigation par niveau et suivi local des chapitres.
+- **Guide de construction d'un modèle économétrique pour un mémoire** : démarche en 10 étapes, du cadrage de la question à la reproductibilité, disponible dans [docs/modele-econometrie-memoire.md](docs/modele-econometrie-memoire.md).
 
 ## Recherche et traçabilité
 
@@ -52,6 +53,7 @@ app/
   globals.css
   page.tsx
 docs/
+  modele-econometrie-memoire.md
   recherche-et-references.md
 ```
 
