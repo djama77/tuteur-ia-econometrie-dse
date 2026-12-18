@@ -96,7 +96,7 @@ export default function Home() {
   const lesson = getLesson(selected,chapterIndex);
   const detailedCourse = selected.code === "M1-16" ? m116Course : selected.code === "M2-02" ? m202Course : m201Course;
   const filtered = useMemo(()=>list.filter(m=>(m.title+" "+m.code+" "+m.description).toLowerCase().includes(search.toLowerCase())),[list,search]);
-  const total = modules.M1.length*3 + modules.M2.length*3;
+  const total = Object.values(modules).flat().reduce((sum, module) => sum + module.chapters.length, 0);
   const percent = Math.round(completed.length/total*100);
   const score = diagnostic.reduce((sum,q,i)=>sum+(answers[i]===q.answer?1:0),0);
 
