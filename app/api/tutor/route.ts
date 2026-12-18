@@ -1,6 +1,7 @@
 import { NextResponse } from "next/server";
 import { m201Course } from "../../data/m2-01";
 import { m202Course } from "../../data/m2-02";
+import { m116Course } from "../../data/m1-16";
 
 type RequestBody = { question?: string; moduleCode?: string; chapterIndex?: number };
 
@@ -50,7 +51,7 @@ export async function POST(request: Request) {
   }
 
   return NextResponse.json({
-    answer: "Je n'ai pas encore de contenu pédagogique indexé suffisamment précis pour répondre à cette question dans ce module. Pour éviter d'inventer une réponse, précisez le concept, la formule ou l'exercice concerné. Le contenu détaillé actuellement intégré concerne le module M2-01 ; les autres modules seront enrichis progressivement à partir des supports de cours.",
+    answer: "Je n'ai pas encore de contenu pédagogique indexé suffisamment précis pour répondre à cette question dans ce module. Pour éviter d'inventer une réponse, précisez le concept, la formule ou l'exercice concerné. Les contenus détaillés actuellement intégrés concernent M1-16, M2-01 et M2-02 ; les autres modules seront enrichis progressivement à partir des supports de cours.",
     source: "Limite du contenu disponible",
     mode: "orientation"
   });
