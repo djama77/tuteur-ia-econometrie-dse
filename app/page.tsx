@@ -5,6 +5,7 @@ import { useEffect, useMemo, useState } from "react";
 import { m201Course } from "./data/m2-01";
 import { m202Course } from "./data/m2-02";
 import TutorChat from "./components/TutorChat";
+import InferenceRoadmap from "./components/InferenceRoadmap";
 
 type Level = "M1" | "M2";
 type Module = { code: string; title: string; description: string; chapters: string[]; duration: string };
@@ -111,6 +112,7 @@ export default function Home() {
         <div className="nav-list">
           <button className={page==="dashboard"?"nav-btn active":"nav-btn"} onClick={()=>nav("dashboard")}><span className="nav-icon">⌂</span>Tableau de bord</button>
           <button className={page==="courses"?"nav-btn active":"nav-btn"} onClick={()=>nav("courses")}><span className="nav-icon">▤</span>Cours et matières</button>
+          <button className={page==="inference"?"nav-btn active":"nav-btn"} onClick={()=>nav("inference")}><span className="nav-icon">∑</span>Statistique inférentielle</button>
           <button className={page==="diagnostic"?"nav-btn active":"nav-btn"} onClick={startDiagnostic}><span className="nav-icon">◎</span>Diagnostic initial</button>
           <button className={page==="progress"?"nav-btn active":"nav-btn"} onClick={()=>nav("progress")}><span className="nav-icon">↗</span>Ma progression</button>
         </div>
@@ -149,6 +151,7 @@ export default function Home() {
               <button className="primary-btn" onClick={markComplete}>{completed.includes(selected.code+"-"+chapterIndex)?"Chapitre déjà marqué comme terminé":"Marquer ce chapitre comme terminé ✓"}</button>
             </article></div>
         </>}
+        {page==="inference" && <InferenceRoadmap />}
         {page==="diagnostic" && <>
           <div className="eyebrow">Évaluation de départ</div><h1>Diagnostic initial</h1><p className="lead">Répondez aux cinq questions. Le résultat donne une première indication de vos acquis en statistique et économétrie ; il ne remplace pas une évaluation universitaire complète.</p>
           <section className="panel" style={{maxWidth:850,marginTop:20}}><div className="panel-head"><h3>Test de positionnement M1 / M2</h3><span>{answers.length} / {diagnostic.length} réponses</span></div>{diagnostic.map((q,i)=><div key={i} style={{padding:"15px 0",borderBottom:"1px solid #edf0f5"}}><h3>{i+1}. {q.question}</h3>{q.options.map((o,j)=><button key={j} disabled={submitted} className={"quiz-option "+(answers[i]===j?"chosen ":"")+(submitted&&j===q.answer?"correct ":"")+(submitted&&answers[i]===j&&j!==q.answer?"wrong":"")} onClick={()=>setAnswers(old=>{const n=[...old];n[i]=j;return n})}>{String.fromCharCode(65+j)}. {o}</button>)}{submitted&&<div className={"feedback "+(answers[i]===q.answer?"good":"bad")}>{answers[i]===q.answer?"Bonne réponse. ":"À revoir. "}{q.explanation}</div>}</div>)}{!submitted?<button className="primary-btn" style={{marginTop:18}} disabled={answers.filter(a=>a!==undefined).length!==diagnostic.length} onClick={()=>setSubmitted(true)}>Corriger mes réponses</button>:<><div className="callout"><b>Votre résultat : {score} / {diagnostic.length}</b><br/>{score>=4?"Très bon point de départ. Poursuivez avec les modules avancés et vérifiez les prérequis propres à chaque chapitre.":score>=2?"Des acquis sont présents. Consolidez les notions indiquées dans les corrections avant de poursuivre.":"Commencez par les fondamentaux de statistique, de régression et d'inférence avant les méthodes avancées."}</div><button className="secondary-btn" onClick={startDiagnostic}>Recommencer le test</button></>}</section>
