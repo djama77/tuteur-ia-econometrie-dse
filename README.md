@@ -70,3 +70,8 @@ docs/
 ## Rigueur scientifique
 
 Aucun résultat empirique, coefficient, effectif ou résultat d'examen DSE n'est inventé. Les exemples fictifs sont identifiés comme tels. Les limites des hypothèses et des méthodes sont expliquées dans les leçons.
+
+
+## Parcours de statistique inférentielle
+
+Une feuille de route progressive en 10 niveaux, des prérequis aux méthodes avancées, avec un calendrier indicatif de 16 semaines et des applications en économie, démographie et évaluation des politiques publiques : [Feuille de route complète de statistique inférentielle](docs/feuille-de-route-statistique-inferentielle.md).
