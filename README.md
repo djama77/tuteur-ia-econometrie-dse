@@ -25,6 +25,11 @@ Une source institutionnelle du ministère sénégalais confirme l'existence du M
 
 Les ressources universitaires externes (MIT OpenCourseWare et cours graduate librement accessibles) servent à structurer les notions et les exercices. Elles sont référencées dans la note documentaire. Les contenus rédigés dans l'application sont des synthèses originales, non des reproductions de cours protégés.
 
+## Cours détaillé déjà intégré
+
+- **M1-16 — Statistique descriptive et probabilités** : trois chapitres détaillés, exemples numériques corrigés, exercices, auto-évaluations et scripts Stata/R/Python. Le module est accessible depuis l'espace Master 1 et son contenu est indexé dans le tuteur IA.
+- **M2-01 et M2-02** : contenus détaillés existants conservés et accessibles.
+
 ## Parcours pédagogique et recherche documentaire
 
 - [Recherche documentaire et architecture des cours M1–M2](docs/recherche-curriculum-M1-M2.md) : synthèse de ressources universitaires MIT, OpenIntro, Tor Vergata et Tübingen, parcours de révision M1, familles de cours M2 et compétences attendues.
