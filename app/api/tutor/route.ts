@@ -28,8 +28,8 @@ export async function POST(request: Request) {
   const chapterIndex = Number.isInteger(body.chapterIndex) ? Math.min(2, Math.max(0, body.chapterIndex as number)) : 0;
   const words = tokens(question);
 
-  if (moduleCode === "M2-01" || moduleCode === "M2-02") {
-    const course = moduleCode === "M2-02" ? m202Course : m201Course;
+  if (moduleCode === "M1-16" || moduleCode === "M2-01" || moduleCode === "M2-02") {
+    const course = moduleCode === "M1-16" ? m116Course : moduleCode === "M2-02" ? m202Course : m201Course;
     const chapter = course[chapterIndex];
     const candidates = chapter.sections.map(section => {
       const corpus = tokens(section.title + " " + section.body.join(" ") + " " + (section.formula ?? "") + " " + (section.bullets ?? []).join(" "));
