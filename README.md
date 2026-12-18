@@ -25,6 +25,13 @@ Une source institutionnelle du ministère sénégalais confirme l'existence du M
 
 Les ressources universitaires externes (MIT OpenCourseWare et cours graduate librement accessibles) servent à structurer les notions et les exercices. Elles sont référencées dans la note documentaire. Les contenus rédigés dans l'application sont des synthèses originales, non des reproductions de cours protégés.
 
+## Parcours pédagogique et recherche documentaire
+
+- [Recherche documentaire et architecture des cours M1–M2](docs/recherche-curriculum-M1-M2.md) : synthèse de ressources universitaires MIT, OpenIntro, Tor Vergata et Tübingen, parcours de révision M1, familles de cours M2 et compétences attendues.
+- [Plan de développement pédagogique](docs/plan-developpement-pedagogique.md) : priorités de production, format obligatoire des chapitres, laboratoire logiciel et exigences du tutorat.
+
+La recherche confirme une progression cohérente entre probabilités, statistique inférentielle, régression, économétrie appliquée et méthodes avancées. Elle ne remplace pas le syllabus officiel de l'étudiant, qui reste nécessaire pour valider l'ordre et les intitulés exacts des enseignements.
+
 ## Lancer le projet
 
 Prérequis : Node.js 20 ou version compatible.
