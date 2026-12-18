@@ -75,3 +75,5 @@ Aucun résultat empirique, coefficient, effectif ou résultat d'examen DSE n'est
 ## Parcours de statistique inférentielle
 
 Une feuille de route progressive en 10 niveaux, des prérequis aux méthodes avancées, avec un calendrier indicatif de 16 semaines et des applications en économie, démographie et évaluation des politiques publiques : [Feuille de route complète de statistique inférentielle](docs/feuille-de-route-statistique-inferentielle.md).
+
+Le parcours est également accessible dans l'interface de l'application via la rubrique **Statistique inférentielle**. Il comprend les 10 niveaux interactifs, des exercices avec corrections, un quiz par niveau, des exemples de commandes STATA/R/Python et un calendrier indicatif de 16 semaines.
