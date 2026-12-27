@@ -89,3 +89,10 @@ Aucun résultat empirique, coefficient, effectif ou résultat d'examen DSE n'est
 Une feuille de route progressive en 10 niveaux, des prérequis aux méthodes avancées, avec un calendrier indicatif de 16 semaines et des applications en économie, démographie et évaluation des politiques publiques : [Feuille de route complète de statistique inférentielle](docs/feuille-de-route-statistique-inferentielle.md).
 
 Le parcours est également accessible dans l'interface de l'application via la rubrique **Statistique inférentielle**. Il comprend les 10 niveaux interactifs, des exercices avec corrections, un quiz par niveau, des exemples de commandes STATA/R/Python et un calendrier indicatif de 16 semaines.
+
+
+## Portefeuille de sujets de mémoire Master 2 — emploi et chômage à Djibouti
+
+Huit propositions de mémoire sont conservées pour comparaison avant le choix définitif : insertion professionnelle des jeunes, inégalités de genre, emploi informel, jeunes NEEF, disparités territoriales, rendements de l'éducation, évaluation des dispositifs publics d'insertion et déterminants macroéconomiques du chômage. Le document présente pour chaque sujet la problématique, les questions, objectifs, variables, méthodes envisageables, données nécessaires, apports, risques et faisabilité. Il comprend également une grille multicritère, un audit préalable des données et l'alignement indicatif avec les modules M2.
+
+Consulter le [portefeuille des huit sujets de mémoire M2 sur l'emploi et le chômage à Djibouti](docs/portefeuille-8-sujets-memoire-m2-emploi-djibouti.md). Aucun sujet n'est encore arrêté : la sélection finale dépendra de l'accès effectif aux données, de leur qualité et de la validation académique.
